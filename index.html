@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Midterm Challenge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="navbar">
+    <a href="#top" class="logo">
+      <svg width="100" height="50" viewBox="0 0 200 100">
+        <rect x="10" y="10" width="180" height="80" rx="15" ry="15" fill="#6b21a8"/>
+        <text x="100" y="60" fill="white" font-size="36" font-family="sans-serif" text-anchor="middle">Palestine</text>
+      </svg>
+    </a>
+
+    <!-- Desktop nav -->
+    <ul class="nav-links">
+      <li><a href="#top">Top</a></li>
+      <li><a href="#mindset">Introduction</a></li>
+      <li><a href="#palestine">Palestine</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#bottom">Bottom</a></li>
+    </ul>
+
+    <!-- Tablet tabbar -->
+    <div class="tabbar">
+      <a href="#top">Top</a>
+      <a href="#mindset">Intro</a>
+      <a href="#palestine">Palestine</a>
+      <a href="#contact">Contact</a>
+      <a href="#bottom">Bottom</a>
+    </div>
+
+    <!-- Mobile Hamburger -->
+    <button class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+
+  <!-- Mobile Menu Panel -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#top">Top</a>
+    <a href="#mindset">Intro</a>
+    <a href="#palestine">Palestine</a>
+    <a href="#contact">Contact</a>
+    <a href="#bottom">Bottom</a>
+  </div>
+</header>
+
+<section id="mindset" class="mindset">
+  <div class="mindset-inner">
+    <h1>Build Your Mindset</h1>
+    <p>Work on your habits daily. Stay motivated.</p>
+  </div>
+</section>
+
+<section id="palestine" class="cards-section">
+  <h2>Palestine Governorates</h2>
+  <div class="cards-grid">
+    <!-- Example Card -->
+    <div class="card">
+      <img src="https://via.placeholder.com/300x180?text=Bethlehem" alt="Bethlehem">
+      <h3>Bethlehem</h3>
+      <p>Historic and religious city.</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/300x180?text=Hebron" alt="Hebron">
+      <h3>Hebron</h3>
+      <p>Large city, ancient markets.</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/300x180?text=Jenin" alt="Jenin">
+      <h3>Jenin</h3>
+      <p>Agricultural and cultural hub.</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/300x180?text=Jericho" alt="Jericho">
+      <h3>Jericho</h3>
+      <p>One of the oldest cities in the world.</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/300x180?text=Nablus" alt="Nablus">
+      <h3>Nablus</h3>
+      <p>Soap factories and old city area.</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/300x180?text=Qalqilya" alt="Qalqilya">
+      <h3>Qalqilya</h3>
+      <p>Near the West Bank boundary.</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/300x180?text=Quds" alt="Quds">
+      <h3>Quds (Jerusalem)</h3>
+      <p>Religious and historic capital.</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/300x180?text=Ramallah" alt="Ramallah">
+      <h3>Ramallah</h3>
+      <p>Administrative and cultural center.</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/300x180?text=Deir+al-Balah" alt="Deir al-Balah">
+      <h3>Deir al-Balah</h3>
+      <p>Coastal governorate in Gaza.</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/300x180?text=Gaza" alt="Gaza">
+      <h3>Gaza</h3>
+      <p>Major city by the sea.</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/300x180?text=Khan+Yunis" alt="Khan Yunis">
+      <h3>Khan Yunis</h3>
+      <p>Southern Gaza region.</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/300x180?text=Rafah" alt="Rafah">
+      <h3>Rafah</h3>
+      <p>Border city south.</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/300x180?text=Tulkarm" alt="Tulkarm">
+      <h3>Tulkarm</h3>
+      <p>North West Bank, agriculture.</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/300x180?text=Tubas" alt="Tubas">
+      <h3>Tubas</h3>
+      <p>Eastern West Bank.</p>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/300x180?text=Salfit" alt="Salfit">
+      <h3>Salfit</h3>
+      <p>Hills and olive groves.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact-section">
+  <h2>Contact Me</h2>
+  <form>
+    <div class="field">
+      <label>Name</label>
+      <input type="text" placeholder="Your Name" required>
+    </div>
+    <div class="field">
+      <label>Subject</label>
+      <input type="text" placeholder="Subject" required>
+    </div>
+    <div class="field">
+      <label>Phone</label>
+      <input type="tel" placeholder="Phone (7-15 digits)" pattern="\d{7,15}" required>
+    </div>
+    <div class="field">
+      <label>Email</label>
+      <input type="email" placeholder="Email (@ftu.ac.th)" pattern=".+@ftu\.ac\.th" required>
+    </div>
+    <div class="field">
+      <label>Secret Word</label>
+      <input type="password" placeholder="Secret Word" minlength="8"
+        pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^A-Za-z0-9]).{8,}" required>
+    </div>
+    <div class="field">
+      <label>Message</label>
+      <textarea placeholder="Your Message" required></textarea>
+    </div>
+    <div class="actions">
+      <button type="submit">Send</button>
+    </div>
+  </form>
+</section>
+
+<footer class="site-footer" id="bottom">
+  <p>© <span id="year"></span> Midterm Challenge</p>
+</footer>
+
+<button class="go-top" id="goTop">↑</button>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  // Go top button
+  const goTop = document.getElementById("goTop");
+  window.addEventListener("scroll", () => {
+    if(window.scrollY > 200){
+      goTop.classList.add("visible");
+    } else {
+      goTop.classList.remove("visible");
+    }
+  });
+  goTop.onclick = () => window.scrollTo({top:0, behavior:"smooth"});
+
+  // Hamburger toggle
+  const hamburger = document.getElementById("hamburger");
+  const mobileMenu = document.getElementById("mobileMenu");
+  hamburger.addEventListener("click", () => {
+    mobileMenu.style.display = mobileMenu.style.display === "flex" ? "none" : "flex";
+  });
+</script>
+
+</body>
+</html>

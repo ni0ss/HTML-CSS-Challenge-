@@ -1,0 +1,329 @@
+/* ===========================
+   RESET & ROOT VARIABLES
+=========================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  :root {
+    --accent: #6b21a8;
+    --muted: #666;
+    --bg: #f8f9fb;
+    --card: #fff;
+    --maxw: 1100px;
+  }
+  
+  /* ===========================
+     BODY & GENERAL
+  =========================== */
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: #111;
+    line-height: 1.4;
+  }
+  
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  button {
+    cursor: pointer;
+    border: none;
+    font-family: inherit;
+  }
+  
+  /* ===========================
+     HEADER / NAVIGATION
+  =========================== */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: linear-gradient(90deg, rgba(107,33,168,0.06), transparent);
+    border-bottom: 1px solid rgba(0,0,0,0.04);
+  }
+  
+  .navbar {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.6rem 1rem;
+  }
+  
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+  }
+  
+  .nav-links a {
+    padding: 0.5rem 0.8rem;
+    border-radius: 6px;
+    transition: 0.3s;
+  }
+  
+  .nav-links a:hover {
+    background: rgba(107,33,168,0.08);
+    color: var(--accent);
+  }
+  
+  /* TABBAR for Tablet */
+  .tabbar {
+    display: none;
+    gap: 0.6rem;
+  }
+  
+  .tabbar a {
+    padding: 0.4rem 0.6rem;
+    border-radius: 6px;
+    transition: 0.3s;
+  }
+  
+  .tabbar a:hover {
+    background: rgba(107,33,168,0.08);
+    color: var(--accent);
+  }
+  
+  /* HAMBURGER for Mobile */
+  .hamburger {
+    display: none;
+    background: none;
+    border: 0;
+    padding: 0.4rem;
+  }
+  
+  .hamburger span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background: #333;
+    margin: 4px 0;
+    border-radius: 2px;
+  }
+  
+  /* MOBILE MENU PANEL */
+  .mobile-menu {
+    display: none;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.6rem 1rem;
+    border-top: 1px solid rgba(0,0,0,0.05);
+    background: white;
+  }
+  
+  .mobile-menu a {
+    padding: 0.6rem;
+    border-radius: 6px;
+  }
+  
+  .mobile-menu a:hover {
+    background: rgba(107,33,168,0.08);
+    color: var(--accent);
+  }
+  
+  /* ===========================
+     MINDSET SECTION
+  =========================== */
+  .mindset {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+    background: linear-gradient(180deg, #fff, #fbf7ff);
+    min-height: 50vh;
+  }
+  
+  .mindset-inner {
+    max-width: var(--maxw);
+    text-align: center;
+  }
+  
+  .mindset-inner h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    color: var(--accent);
+  }
+  
+  .mindset-inner p {
+    color: var(--muted);
+    margin-bottom: 1rem;
+  }
+  
+  /* ===========================
+     CARDS SECTION
+  =========================== */
+  .cards-section {
+    max-width: var(--maxw);
+    margin: 2rem auto;
+    padding: 1rem;
+  }
+  
+  .cards-section h2 {
+    margin-bottom: 1rem;
+    color: var(--accent);
+    text-align: center;
+  }
+  
+  .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1rem;
+  }
+  
+  .card {
+    background: var(--card);
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(16,24,40,0.06);
+    overflow: hidden;
+  }
+  
+  .card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    display: block;
+  }
+  
+  .card h3 {
+    padding: 0.6rem 0.8rem 0;
+    margin-bottom: 0.2rem;
+  }
+  
+  .card p {
+    padding: 0 0.8rem 1rem;
+    color: var(--muted);
+  }
+  
+  /* ===========================
+     CONTACT FORM
+  =========================== */
+  .contact-section {
+    max-width: 720px;
+    margin: 2rem auto;
+    padding: 1rem;
+    background: var(--card);
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(16,24,40,0.04);
+  }
+  
+  .contact-section h2 {
+    color: var(--accent);
+    margin-bottom: 0.6rem;
+    text-align: center;
+  }
+  
+  .field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 0.8rem;
+  }
+  
+  .field label {
+    font-size: 0.9rem;
+    margin-bottom: 0.3rem;
+  }
+  
+  .field input,
+  .field textarea {
+    padding: 0.6rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+  }
+  
+  .actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 0.5rem;
+  }
+  
+  .actions button {
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    border: 0;
+    background: var(--accent);
+    color: white;
+  }
+  
+  .actions button:hover {
+    background: #51107d;
+  }
+  
+  /* ===========================
+     FOOTER
+  =========================== */
+  .site-footer {
+    max-width: var(--maxw);
+    margin: 2rem auto;
+    padding: 1rem;
+    text-align: center;
+    color: var(--muted);
+  }
+  
+  /* ===========================
+     GO TOP BUTTON
+  =========================== */
+  .go-top {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    background: var(--accent);
+    color: white;
+    border: 0;
+    padding: 0.6rem 0.7rem;
+    border-radius: 8px;
+    display: inline-block;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.25s;
+    z-index: 99;
+  }
+  
+  .go-top.visible {
+    opacity: 1;
+    transform: none;
+  }
+  
+  /* ===========================
+     RESPONSIVE RULES
+  =========================== */
+  /* Desktop: show nav-links */
+  @media (min-width: 1024px) {
+    .nav-links { display: flex; }
+    .tabbar { display: none; }
+    .hamburger { display: none; }
+    .mobile-menu { display: none !important; }
+  }
+  
+  /* Tablet: show tabbar */
+  @media (min-width: 600px) and (max-width: 1023px) {
+    .nav-links { display: none; }
+    .tabbar { display: flex; }
+    .hamburger { display: none; }
+    .mobile-menu { display: none; }
+  }
+  
+  /* Mobile: show hamburger */
+  @media (max-width: 599px) {
+    .nav-links { display: none; }
+    .tabbar { display: none; }
+    .hamburger { display: block; }
+    .mobile-menu { display: none; flex-direction: column; }
+    .cards-grid { grid-template-columns: 1fr; }
+  }
+  
